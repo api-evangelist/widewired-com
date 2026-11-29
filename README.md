@@ -65,4 +65,108 @@
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
 widewired-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://widewired.com/
+
+**Areas:** Company
+
+## widewired-com on APIs.io
+
+Everything profiled for widewired-com is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/widewired-com/](https://apis.io/providers/widewired-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [widewired-com Account API](https://apis.io/apis/widewired-com/widewired-com-account-api/) — The account API from widewired-com, for account.
+- [widewired-com Billing API](https://apis.io/apis/widewired-com/widewired-com-billing-api/) — The billing API from widewired-com, for billing.
+- [widewired-com Controller API](https://apis.io/apis/widewired-com/widewired-com-controller-api/) — The controller API from widewired-com, for controller.
+- [widewired-com Livechat API](https://apis.io/apis/widewired-com/widewired-com-livechat-api/) — The livechat API from widewired-com, for livechat.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [widewired-com Agentic Access](https://apis.io/agentic-access/widewired-com/widewired-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [widewired-com API Rules](https://apis.io/rules/widewired-com/widewired-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [widewired-com Authentication](https://apis.io/security/widewired-com/widewired-com-authentication/)
+- [widewired-com Domain Security](https://apis.io/security/widewired-com/widewired-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://widewired.com/)
+- [Documentation](https://dev.widewired.com/)
+- [Getting started](https://dev.widewired.com/page/docs/quickstart)
+- [API reference](https://dev.widewired.com/llms-full.txt)
+
+## API Evangelist rating
+
+**Kin Score 37.4** — thin · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 55.4 |
+| Contract quality | 46.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 46.9 |
+| Access clarity | 0.0 |
+
+**Agent readiness 29.9** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/widewired-com/](https://apis.io/providers/widewired-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for widewired-com: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/widewired-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
